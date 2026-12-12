@@ -1,323 +1,49 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f7f2">
-  <title>Arjun Gulati | Engineering Portfolio</title>
-  <meta name="description" content="Explore Arjun Gulati’s engineering projects, from the Vapor-X vacuum dryer at Lambert iGEM to biomedical instruments at UCLA’s Ozcan Lab.">
-  <link rel="canonical" href="https://arjungulati.vercel.app/">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://arjungulati.vercel.app/">
-  <meta property="og:site_name" content="Arjun Gulati">
-  <meta property="og:title" content="Arjun Gulati | Engineering Portfolio">
-  <meta property="og:description" content="Circuit boards, embedded software, and biomedical instruments. Explore my projects with Lambert iGEM and UCLA’s Ozcan Lab.">
-  <meta property="og:image" content="https://arjungulati.vercel.app/portfolio-card.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Arjun Gulati’s engineering portfolio with a CAD rendering of the Vapor-X vacuum dryer.">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Arjun Gulati | Engineering Portfolio">
-  <meta name="twitter:description" content="Circuit boards, embedded software, and biomedical instruments.">
-  <meta name="twitter:image" content="https://arjungulati.vercel.app/portfolio-card.png">
-  <meta name="twitter:image:alt" content="Arjun Gulati’s engineering portfolio featuring the Vapor-X vacuum dryer.">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="projects.css">
-  <link rel="stylesheet" href="about.css">
-  <script src="script.js" defer></script>
-</head>
-<body id="top">
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead">
-    <div class="frame masthead-inner">
-      <a class="brand" href="#top" aria-label="Arjun Gulati, back to top"><span class="brand-mark" aria-hidden="true">ag</span><span class="brand-caption">Engineering portfolio</span></a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="#work">Projects</a>
-        <a href="#beginning">About</a>
-        <a href="#experience">Experience</a>
-      </nav>
-    </div>
-  </header>
-  <main id="main">
-    <section class="intro frame" aria-labelledby="intro-title">
-      <div class="intro-copy">
-        <p class="place">Suwanee, Georgia</p>
-        <h1 id="intro-title">Arjun <em>Gulati</em></h1>
-        <p class="intro-bio">I’m a junior at Lambert High School. I design circuit boards, write embedded software, and build instruments for biomedical research.</p>
-        <a class="explore" href="#work">Explore my projects <span aria-hidden="true">↓</span></a>
-      </div>
-      <figure class="instrument">
-        <div id="instrument-stage" class="instrument-stage" data-view="cad">
-          <div class="draft-grid" aria-hidden="true"></div>
-          <img class="instrument-photo" src="vapor.webp" alt="Vapor-X CAD model showing the vacuum chamber above the control enclosure." width="954" height="992" fetchpriority="high">
-          <span class="leader leader-chamber" aria-hidden="true">Vacuum chamber</span>
-          <span class="leader leader-pcb" aria-hidden="true">Control enclosure</span>
-        </div>
-        <figcaption class="instrument-caption">
-          <div><a class="instrument-name" href="#vapor">Vapor-X <span aria-hidden="true">↘</span></a><p>Vacuum dryer · Lambert iGEM</p></div>
-          <div class="view-options" role="group" aria-label="Vapor-X views" hidden>
-            <button type="button" data-mode="cad" aria-pressed="true" aria-controls="instrument-stage">CAD</button>
-            <button type="button" data-mode="build" aria-pressed="false" aria-controls="instrument-stage">Build</button>
-            <button type="button" data-mode="pcb" aria-pressed="false" aria-controls="instrument-stage">PCB</button>
-          </div>
-        </figcaption>
-      </figure>
-    </section>
-<section id="work" class="collection" aria-labelledby="collection-title">
-  <div class="collection-inner">
-    <header class="collection-heading">
-      <h2 id="collection-title">Selected projects</h2>
-      <p>Hardware from Lambert iGEM and the UCLA Ozcan Lab, alongside my independent builds in mechanics and software.</p>
-    </header>
-
-    <article id="reader" class="collection-feature" aria-labelledby="reader-title">
-      <div class="collection-plate">
-        <figure>
-          <img src="photos/p4-2.webp" width="1125" height="1500" loading="lazy" alt="Assay reader prototype with a breadboard, wiring, and heater connections">
-          <figcaption>Breadboard prototype</figcaption>
-        </figure>
-        <figure>
-          <img src="photos/p4-3.webp" width="1038" height="1230" loading="lazy" alt="Green printed circuit board design for the heater controller">
-          <figcaption>Controller PCB</figcaption>
-        </figure>
-      </div>
-      <div class="collection-feature-copy">
-        <p class="collection-meta">UCLA Ozcan Lab</p>
-        <h3 id="reader-title">Raspberry Pi<br>assay reader</h3>
-        <p>At UCLA’s Ozcan Lab, I’m building the electronics for a reader that looks for cancer biomarkers in blood serum. My work connects the heater controls and camera to a Raspberry Pi.</p>
-        <details class="project-notes">
-          <summary>Design notes</summary>
-          <div class="project-notes-body">
-            <p>The reader needs to manage temperature and record the assay’s visual output. I worked on the three-zone heating module and its custom controller board as part of my remote internship.</p>
-            <div class="project-gallery">
-              <a href="photos/p4-1.webp"><img src="photos/p4-1.webp" loading="lazy" width="1182" height="1324" alt="">Circuit architecture</a>
-              <a href="photos/p4-3.webp"><img src="photos/p4-3.webp" loading="lazy" width="1038" height="1230" alt="">Controller layout</a>
-            </div>
-          </div>
-        </details>
-      </div>
-    </article>
-
-    <div class="collection-cards">
-      <article id="vapor" class="collection-card">
-        <figure class="project-cover cover-device"><img src="photos/p2-2.webp" width="1500" height="842" loading="lazy" alt="Assembled Vapor-X vacuum dryer between two crocheted bees"></figure>
-        <p class="collection-meta">Lambert iGEM</p>
-        <h3>Vapor-X</h3>
-        <p>As hardware lead, I led the development of a vacuum dryer that costs under $80. We built a custom circuit board and enclosure, and I programmed the web controls.</p>
-        <details class="project-notes">
-          <summary>Project gallery &amp; research</summary>
-          <div class="project-notes-body">
-            <p>A small display and rotary encoder let users control the dryer at the bench. The web interface gives them access from a phone as well.</p>
-            <p>In external testing at Georgia Tech, samples retained 98% of the undried control’s GFP expression after drying and reconstitution.</p>
-            <div class="project-gallery">
-              <a href="photos/p2-1.webp"><img src="photos/p2-1.webp" width="576" height="432" loading="lazy" alt="">Control board</a>
-              <a href="photos/p2-3.webp"><img src="photos/p2-3.webp" width="761" height="1500" loading="lazy" alt="">Web controls</a>
-              <a href="photos/p2-4.webp"><img src="photos/p2-4.webp" width="572" height="770" loading="lazy" alt="">Enclosure CAD</a>
-            </div>
-            <a class="project-resource" href="https://2026.igem.wiki/lambert-ga/hardware">Read the team’s research</a>
-          </div>
-        </details>
-      </article>
-
-      <article id="vertical" class="collection-card">
-        <figure class="project-cover cover-mechanism"><img src="photos/p5-1.webp" width="656" height="1500" loading="lazy" alt="Cutaway CAD view of the stage and actuator for the syringe mechanism"></figure>
-        <p class="collection-meta">UCLA Ozcan Lab</p>
-        <h3>Vertical flow assay automation</h3>
-        <p>I’m developing a dispensing mechanism for an assay that studies heart attack biomarkers. The device pairs automated liquid handling with an overhead camera.</p>
-        <details class="project-notes">
-          <summary>Mechanical design</summary>
-          <div class="project-notes-body">
-            <p>My contribution is the Raspberry Pi system that coordinates the syringe mechanism. The camera records color changes in the assay for the lab’s analysis.</p>
-            <a class="project-resource" href="photos/p5-1.webp">View the full CAD rendering</a>
-          </div>
-        </details>
-      </article>
-
-      <article id="launcher" class="collection-card">
-        <figure class="project-cover cover-sport"><img src="photos/p3-1.webp" width="1125" height="1500" loading="lazy" alt="Wood-mounted pickleball practice machine on a table"></figure>
-        <p class="collection-meta">Independent build</p>
-        <h3>Pickleball launcher</h3>
-        <p>A tabletop practice machine that brought my CAD work into the workshop. I built the prototype and gave it both a physical control and a mobile interface.</p>
-        <details class="project-notes">
-          <summary>Prototype gallery</summary>
-          <div class="project-notes-body">
-            <div class="project-gallery">
-              <a href="photos/p3-4.webp"><img src="photos/p3-4.webp" loading="lazy" width="1500" height="1186" alt="">Mechanical CAD</a>
-              <a href="photos/p3-3.webp"><img src="photos/p3-3.webp" loading="lazy" width="844" height="1500" alt="">Assembled prototype</a>
-            </div>
-            <a class="project-resource" href="https://drive.google.com/drive/folders/1Ri-dHQVJBI-EpjswmZctmUWVzoFK3ToQ?usp=sharing">Project files</a>
-          </div>
-        </details>
-      </article>
-    </div>
-
-    <div class="collection-software">
-      <h3 class="software-heading">Software projects</h3>
-      <article id="attendance" class="software-row">
-        <img class="software-thumb" src="photos/p6-2.webp" width="271" height="184" loading="lazy" alt="Face recognition demo highlighting a participant on camera">
-        <div class="software-name">
-          <p class="collection-meta">Python · Computer vision</p>
-          <h4>Machine learning attendance system</h4>
-        </div>
-        <div class="software-summary">
-          <p>I built a prototype that recognizes a face on a webcam and writes the attendance record to a file.</p>
-          <details class="project-notes">
-            <summary>Demo &amp; code</summary>
-            <div class="project-notes-body">
-              <p>The prototype compares a camera frame with previously recorded face encodings. Using it in a classroom would require consent and privacy safeguards.</p>
-              <div class="project-links"><a class="project-resource" href="https://youtu.be/0fj09tKC7rU">Watch the demo</a><a class="project-resource" href="https://drive.google.com/file/d/1M-tS9MiAjzPR30TP1ktwIJinQ5GXGCW9/view?usp=sharing">Source code</a><a class="project-resource" href="photos/p6-1.webp">Sample attendance log</a></div>
-            </div>
-          </details>
-        </div>
-      </article>
-
-      <article id="lymeguard" class="software-row">
-        <img class="software-thumb" src="photos/p7-1.webp" width="1500" height="1091" loading="lazy" alt="LymeGuard app running on a tablet">
-        <div class="software-name">
-          <p class="collection-meta">SwiftUI · Mobile app</p>
-          <h4>LymeGuard</h4>
-        </div>
-        <div class="software-summary">
-          <p>A tick bite journal that lets people record symptoms and photos and share their timeline with a healthcare provider.</p>
-          <details class="project-notes">
-            <summary>App &amp; references</summary>
-            <div class="project-notes-body">
-              <p>The app also brings together educational material on tick bite prevention, removal, and symptoms of Lyme disease.</p>
-              <div class="project-links"><a class="project-resource" href="photos/p7-1.webp">View the home screen</a><a class="project-resource" href="https://www.cdc.gov/lyme/signs-symptoms/index.html">CDC symptom guidance</a><a class="project-resource" href="https://www.cdc.gov/lyme/data-research/facts-stats/">CDC surveillance data</a></div>
-            </div>
-          </details>
-        </div>
-      </article>
-
-      <article id="schoolcaddy" class="software-row">
-        <img class="software-thumb" src="photos/p8-1.webp" width="1500" height="844" loading="lazy" alt="SchoolCaddy’s saved links open in Chrome">
-        <div class="software-name">
-          <p class="collection-meta">JavaScript · Chrome extension</p>
-          <h4>SchoolCaddy</h4>
-        </div>
-        <div class="software-summary">
-          <p>During remote learning, I built a Chrome extension so students could open their daily class links in one click.</p>
-          <details class="project-notes">
-            <summary>Demo &amp; extension</summary>
-            <div class="project-notes-body">
-              <p>Teachers could export a collection of class links and send it to students, who could then import the whole set into Chrome.</p>
-              <div class="project-links"><a class="project-resource" href="https://youtu.be/hQ-2LPW1WT4">Watch the demo</a><a class="project-resource" href="https://drive.google.com/file/d/1W1qp1cDZUTPfAXcHqOY_xyaB06KZqNiK/view?usp=sharing">Extension ZIP</a><a class="project-resource" href="photos/p8-2.webp">Saved links screen</a></div>
-            </div>
-          </details>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-<section id="beginning" class="bio-band" aria-labelledby="bio-title">
-  <div class="bio-wrap">
-    <div class="bio-intro">
-      <h2 id="bio-title">How I got started</h2>
-      <p class="bio-lede">It started with a game on our <i>iMac.</i></p>
-    </div>
-    <div class="bio-story">
-      <p>When I was nine, I wanted to play a Windows-only game on our family iMac. I figured out how to boot Windows from an external drive so I could play it.</p>
-      <p>Today, I work on embedded systems and biomedical devices through Lambert iGEM and my internship at UCLA’s Ozcan Lab.</p>
-    </div>
-  </div>
-</section>
-
-<section id="experience" class="background-section" aria-labelledby="background-title">
-  <div class="background-inner">
-    <h2 id="background-title">Experience <i>&amp;</i> education</h2>
-    <div class="background-group">
-      <h3 id="people">Research &amp; service</h3>
-      <div class="background-records">
-        <article id="swarm" class="background-record">
-          <div>
-            <h4>Lambert iGEM</h4>
-            <p class="background-role">Captain &amp; Hardware Lead</p>
-            <p>I coordinate technical development across our research committees and lead daily Hive Huddles. Our team appeared on CBS’s <i>60 Minutes</i>. Our 2026 project, SWARM, focused on honeybee health.</p>
-            <a class="background-link" href="https://2026.igem.wiki/lambert-ga/">Explore the team’s SWARM project <span aria-hidden="true">↗</span></a>
-          </div>
-          <p class="background-date">Aug 2024 – May 2028 <small>(expected)</small></p>
-        </article>
-        <article class="background-record">
-          <div>
-            <h4>Ozcan Lab, UCLA</h4>
-            <p class="background-role">Research intern · Samueli School of Engineering</p>
-            <p>I work remotely on hardware for low-cost diagnostic readers, including temperature control and imaging for Raspberry Pi–based instruments.</p>
-          </div>
-          <p class="background-date">Sep 2024 – present</p>
-        </article>
-        <article class="background-record">
-          <div>
-            <h4>National Honor Society</h4>
-            <p class="background-role">Officer</p>
-            <p>I’ve hosted community service workshops and education initiatives on healthcare and synthetic biology.</p>
-          </div>
-          <p class="background-date">Jan 2026 – May 2028 <small>(expected)</small></p>
-        </article>
-        <article class="background-record">
-          <div>
-            <h4>Blessings in a Backpack</h4>
-            <p class="background-role">Officer</p>
-            <p>I organize food-packing sessions and maintain our website to support children facing food insecurity.</p>
-          </div>
-        </article>
-        <article class="background-record">
-          <div>
-            <h4>Lambert Mock Trial</h4>
-            <p class="background-role">Varsity team member</p>
-            <p>I was one of two freshmen selected for the varsity competition team.</p>
-          </div>
-          <p class="background-date">Sep 2024 – Mar 2026</p>
-        </article>
-      </div>
-    </div>
-    <div class="background-group">
-      <h3>Education</h3>
-      <div class="background-records">
-        <article class="background-record">
-          <div>
-            <h4>Lambert High School</h4>
-            <p class="background-role">Suwanee, Georgia · Grade 11 · 4.45 GPA</p>
-            <p>Pathways in computer science, healthcare science, and food and nutrition.</p>
-          </div>
-          <p class="background-date">Class of 2028 <small>(expected)</small></p>
-        </article>
-        <details class="background-disclosure">
-          <summary>Coursework</summary>
-          <div class="background-disclosure-content">
-            <p>AP Human Geography, AP Computer Science Principles, AP Psychology, AP Precalculus, AP Biology, AP Statistics, AP World History, AP Computer Science Applications, Essentials of Biotechnology, AP Calculus AB/BC, Applications of Biotechnology, AP Chemistry, DE US History, DE English Language/Composition, and DE US Government.</p>
-          </div>
-        </details>
-        <details class="background-disclosure">
-          <summary>Skills &amp; languages</summary>
-          <dl class="background-skills background-disclosure-content">
-            <dt>Programming</dt>
-            <dd>Python, JavaScript, HTML, CSS, Arduino IDE, Java, Astro, React, SwiftUI</dd>
-            <dt>Hardware</dt>
-            <dd>Arduino, Raspberry Pi, CAD, KiCad, PCB design, 3D printing</dd>
-            <dt>Languages</dt>
-            <dd>English (native), Hindi (professional working proficiency), Spanish (elementary proficiency)</dd>
-          </dl>
-        </details>
-      </div>
-    </div>
-    <div class="background-group background-honors">
-      <h3>Recognition</h3>
-      <ul class="background-records">
-        <li><span class="background-year">2026</span><div><strong>Young Inventor’s Award</strong><span>Georgia Intellectual Property Alliance</span></div></li>
-        <li><span class="background-year">2025</span><div><strong>Quarterfinalist</strong><span>39th Stanford University Invitational Debate Competition</span></div></li>
-        <li><span class="background-year">2024</span><div><strong>Top 10, Exploring Computer Science</strong><span>National FBLA</span></div></li>
-        <li><span class="background-year">2023</span><div><strong>All-State Band, trumpet</strong><span>GMEA · Top 1% of middle school musicians in Georgia</span></div></li>
-        <li><span class="background-year">2021</span><div><strong>First place</strong><span>Georgia State Technology Fair</span></div></li>
-      </ul>
-    </div>
-  </div>
-</section>
-</main>
-<footer class="portfolio-foot">
-  <div class="portfolio-foot-inner">
-    <div><strong>Arjun Gulati</strong><span>Suwanee, Georgia</span></div>
-    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
-  </div>
-</footer>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Arjun Gulati — a story of engineering, curiosity and research."><title>Arjun Gulati | Engineering Portfolio</title><link rel="stylesheet" href="style.css"></head>
+<body><header><a class="wordmark" href="#top" aria-label="Arjun Gulati — home"><span class="monogram">AG</span></a><nav aria-label="Main navigation"><a href="#beginning">About</a><a href="#work">Projects</a><a href="#experience">Experience</a></nav><button id="motion" type="button" aria-pressed="false">Pause motion</button></header><div class="progress" aria-hidden="true"></div>
+<main id="top">
+<section class="hero" aria-label="Introduction">
+<div class="hero-stage sticky">
+<div class="hero-title"><p class="kicker">Engineering portfolio</p><h1>Arjun<br>Gulati</h1><p>I’m a junior at Lambert High School interested in electrical and computer engineering.</p><p class="hero-school">11th grade · Lambert High School · Suwanee, Georgia</p><a class="hero-cta" href="#work">View my projects</a></div>
+<svg class="workbench" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#7c8865" opacity=".24"/></pattern><pattern id="mat" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#88a38d" stroke-width="1" fill="none"/></pattern><filter id="shadow"><feDropShadow dx="10" dy="14" stdDeviation="5" flood-color="#172e2a" flood-opacity=".22"/></filter></defs>
+<rect width="1440" height="900" fill="#d8d6bf"/><rect width="1440" height="900" fill="url(#dots)"/>
+<g class="bench-back"><path d="M0 700Q340 639 610 754T1440 700V900H0" fill="#a7b197"/><g transform="translate(860 85) rotate(-12)" filter="url(#shadow)"><rect width="490" height="570" rx="20" fill="#37594d"/><rect x="22" y="22" width="446" height="526" rx="8" fill="url(#mat)" stroke="#89a28d"/><path d="M45 45H445M45 525H445M45 45V525M445 45V525" stroke="#a7c0a1" stroke-width="2" stroke-dasharray="3 8"/></g></g>
+<g id="notebook" transform="translate(90 620) rotate(-12)" filter="url(#shadow)"><rect width="400" height="300" rx="5" fill="#9a5943"/><rect x="12" y="9" width="388" height="282" rx="3" fill="#f9f5e6"/><path d="M206 9v282" stroke="#a6a08c" stroke-width="2"/><g stroke="#d7d3c4"><path d="M30 50H185M30 79H185M30 108H185M30 137H185M30 166H185M30 195H185M225 50H380M225 79H380M225 108H380M225 137H380M225 166H380"/></g><g stroke="#496d65" fill="none" stroke-width="2"><path d="M46 111v-65h92v65h-92m-11-40h11m92 0h22M241 56h45v40h32v38h42M241 74h25v52h38"/></g><text x="35" y="231" font-family="Georgia" font-style="italic" fill="#9a5943" font-size="21">what if?</text></g>
+<g id="hero-board" transform="translate(1000 290) rotate(-12)" filter="url(#shadow)"><rect x="0" y="0" width="270" height="350" rx="17" fill="#245e48" stroke="#25483e" stroke-width="4"/><rect x="20" y="20" width="230" height="310" rx="6" fill="#36755b" stroke="#aac0a0"/><g fill="none" stroke="#d2ac62" stroke-width="3"><path d="M30 48h55v35h34m-89 23h42l34 30m-76 89h50v-52h35m125-120h-64v31h-31m95 24h-38v39h-42m80 81h-50v-50h-30m-95 79h50v-35m90 35h-41v-35"/></g><g fill="#e3bf74"><circle cx="32" cy="32" r="8"/><circle cx="238" cy="32" r="8"/><circle cx="32" cy="318" r="8"/><circle cx="238" cy="318" r="8"/></g><rect x="104" y="106" width="76" height="76" rx="6" fill="#303a34" stroke="#dbd5b9" stroke-width="3"/><path d="M95 117h10m-10 12h10m-10 12h10m-10 12h10m-10 12h10m75-48h10m-10 12h10m-10 12h10m-10 12h10m-10 12h10" stroke="#e5c77f" stroke-width="5"/><rect x="88" y="231" width="95" height="47" rx="5" fill="#e5e0c9" stroke="#b1bb9f"/><rect x="115" y="-9" width="48" height="29" rx="3" fill="#b4bfb6" stroke="#476151" stroke-width="2"/><text x="142" y="150" fill="#d2d5bb" font-size="17" text-anchor="middle" font-family="monospace">μC</text><g fill="#e1c271"><rect x="53" y="53" width="19" height="48" rx="3"/><rect x="204" y="224" width="19" height="48" rx="3"/></g></g>
+<g id="pliers" transform="translate(1360 530) rotate(24)" filter="url(#shadow)"><path d="M0 0L-42-95-55-160-30-170 0-95 30-170 55-160 42-95Z" fill="#828f86" stroke="#4c6257" stroke-width="5"/><path d="M0-6-39 156Q-64 168-68 139L-24-15M0-6 39 156Q64 168 68 139L24-15" fill="#ab5138" stroke="#753d32" stroke-width="5"/><circle r="16" fill="#bebeb0" stroke="#58685e" stroke-width="5"/></g>
+<g id="wire" fill="none" stroke-linecap="round" stroke-width="9"><path d="M1235 0C1030 90 754 15 779 193S985 400 860 554 695 817 850 900" stroke="#9d5038"/><path d="M1260 0C1055 100 820 27 818 199S1024 402 905 580 760 810 900 900" stroke="#3f6456"/></g>
+<g transform="translate(690 725) rotate(30)" filter="url(#shadow)"><rect x="-13" width="26" height="123" rx="10" fill="#b86a42" stroke="#8d5035" stroke-width="2"/><path d="M-5 0v-85H5V0" fill="#b7bfb5" stroke="#64796c" stroke-width="2"/></g>
+</svg></div></section>
+<section id="beginning" class="story beginning"><div class="stage sticky">
+<div class="copy"><p class="kicker">About me</p><div class="panel" data-at="0"><h2>How I got started</h2><p>When I was nine, I wanted to play a Windows-only game on our iMac.</p></div><div class="panel" data-at=".38"><h2>My first workaround</h2><p>I figured out how to boot Windows from an external drive so I could play it.</p></div><div class="panel" data-at=".73"><h2>My interests today</h2><p>Today, I work on embedded systems and biomedical devices through Lambert iGEM and my internship at UCLA.</p></div></div>
+<div class="art computer"><svg viewBox="0 0 800 680" role="img" aria-label="Illustrated computer with an external storage drive"><defs><filter id="drop"><feDropShadow dx="6" dy="12" stdDeviation="8" flood-opacity=".15"/></filter><pattern id="screen-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a2b2a1" stroke-width=".8"/></pattern></defs><ellipse cx="410" cy="570" rx="270" ry="35" fill="#423f3120"/><g filter="url(#drop)"><path d="M350 430h90v97l55 20H295l55-20Z" fill="#9ea597" stroke="#6a796e" stroke-width="2"/><rect x="100" y="100" width="600" height="365" rx="22" fill="#b9c0b1" stroke="#63776a" stroke-width="3"/><rect x="118" y="118" width="564" height="304" rx="9" fill="#263f35"/><rect x="139" y="139" width="522" height="262" fill="#e7ebd9"/><rect x="139" y="139" width="522" height="262" fill="url(#screen-grid)"/><circle cx="400" cy="443" r="5" fill="#688176"/></g><g id="error"><rect x="243" y="207" width="314" height="127" rx="8" fill="#fffdf4" stroke="#caa997" stroke-width="2"/><circle cx="278" cy="242" r="16" fill="#b5523a"/><path d="m272 236 12 12m0-12-12 12" stroke="#fff" stroke-width="3"/><text x="305" y="248" font-size="19" fill="#263f35" font-weight="700">Can't open this app</text><text x="278" y="285" font-size="15" fill="#58645a">Windows required</text></g><g id="boot"><rect x="217" y="197" width="366" height="146" rx="8" fill="#2f4f42"/><text x="400" y="242" fill="#e7ead7" font-size="20" text-anchor="middle">Booting from external drive</text><rect x="258" y="267" width="284" height="13" rx="6" fill="#789181"/><rect id="boot-fill" x="258" y="267" width="284" height="13" rx="6" fill="#eab76b"/><text id="boot-status" x="400" y="308" fill="#fff7d8" font-size="16" text-anchor="middle">Loading...</text></g><path id="connection" d="M713 507C757 506 768 408 692 399" stroke="#aa503a" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="170" stroke-dashoffset="170"/><g id="drive" filter="url(#drop)"><rect x="600" y="478" width="116" height="82" rx="9" fill="#a8aa95" stroke="#5d7467" stroke-width="3"/><rect x="616" y="495" width="84" height="44" rx="3" fill="#d7d7c1"/><path d="M625 513h66m-66 7h45" stroke="#819480" stroke-width="3"/><circle cx="692" cy="550" r="3" fill="#3f8b57"/></g></svg></div><div class="scene-index"><span></span><span></span><span></span></div></div></section>
+<section id="work" class="work-index"><div class="index-inner"><div><p class="kicker">Selected work</p><h2>Projects</h2><p>My hardware and software projects, including research from Lambert iGEM and the Ozcan Lab.</p></div><div class="index-list"><a href="#vapor"><span class="index-num">01</span><span><b>Vapor-X</b><small>Vacuum dryer · embedded systems</small></span><span class="index-plus">+</span></a><a href="#launcher"><span class="index-num">02</span><span><b>Pickleball Launcher</b><small>Mechanical design · Arduino</small></span><span class="index-plus">+</span></a><a href="#reader"><span class="index-num">03</span><span><b>Raspberry Pi-Based Assay Reader</b><small>Biomedical hardware · UCLA</small></span><span class="index-plus">+</span></a><a href="#vertical"><span class="index-num">04</span><span><b>Vertical Flow Assay Automation</b><small>Biomedical hardware · UCLA</small></span><span class="index-plus">+</span></a><a href="#attendance"><span class="index-num">05</span><span><b>Machine Learning Attendance System</b><small>Python · computer vision</small></span><span class="index-plus">+</span></a><a href="#lymeguard"><span class="index-num">06</span><span><b>LymeGuard</b><small>SwiftUI · mobile app</small></span><span class="index-plus">+</span></a><a href="#schoolcaddy"><span class="index-num">07</span><span><b>SchoolCaddy</b><small>JavaScript · Chrome extension</small></span><span class="index-plus">+</span></a></div></div></section><section id="vapor" class="story vapor"><div class="stage sticky">
+<div class="copy"><p class="kicker">Frugal vacuum dryer · Lambert iGEM</p><div class="panel" data-at="0"><h2>Vapor-X</h2><p>Lyophilization (freeze-drying) stabilizes biological and chemical samples for long-term storage, but commercial lyophilizers can cost thousands of dollars. As Lambert iGEM’s Hardware Committee Lead, I led the development of Vapor-X, an affordable vacuum dryer costing under $80.</p></div><div class="panel" data-at=".27"><h2>System design</h2><p>Vapor-X uses a Raspberry Pi Pico W to control a 12 V vacuum pump, resistive heating pad, and thermistor. The pump reduces pressure inside an airtight mason jar, lowering water’s boiling point and allowing samples to dry at reduced temperatures.</p></div><div class="panel" data-at=".58"><h2>Hardware and firmware</h2><p>We integrated the electronics into a custom printed circuit board (PCB) and designed a 3D-printed casing and sample holder. An OLED display and rotary encoder provide user control. I also programmed a pipeline that allows Vapor-X to initiate its own Wi-Fi hotspot and be controlled remotely through a web app.</p></div><div class="panel" data-at=".83"><h2><strong>98%</strong> GFP expression retained</h2><p>We tested Vapor-X with biological and chemical samples. In external testing at Georgia Tech, reconstituted DNA and lysate retained 98% GFP expression compared with the undried control.</p><a class="underlink" href="https://2026.igem.wiki/lambert-ga/hardware" target="_blank" rel="noopener">Read the research</a></div></div>
+<div class="art vapor-art"><svg id="vapor-svg" viewBox="0 0 800 700" role="img" aria-label="Conceptual engineering illustration of the Vapor-X vacuum dryer assembly"><defs><linearGradient id="jar" x1="0" x2="1"><stop stop-color="#98bdb0" stop-opacity=".65"/><stop offset=".4" stop-color="#e7eddb" stop-opacity=".18"/><stop offset="1" stop-color="#739e91" stop-opacity=".65"/></linearGradient><filter id="ds"><feDropShadow dx="8" dy="12" stdDeviation="6" flood-opacity=".14"/></filter></defs><ellipse cx="410" cy="588" rx="265" ry="31" fill="#193d3020"/>
+<g id="base" filter="url(#ds)"><path d="M193 483 425 427 635 488 405 547Z" fill="#c0c3ab" stroke="#789082" stroke-width="3"/><path d="M193 483v78l212 59v-73Z" fill="#abb29c" stroke="#789082" stroke-width="3"/><path d="M405 547 635 488v78l-230 54Z" fill="#6c8271" stroke="#58735e" stroke-width="3"/><path d="m425 558 104-25v28l-104 25Z" fill="#294e3c"/><path d="m437 567 74-18" stroke="#bbdc9c" stroke-width="3"/><ellipse cx="574" cy="541" rx="16" ry="18" transform="rotate(-12 574 541)" fill="#d3d4bd" stroke="#496a57" stroke-width="3"/></g>
+<g id="pcb" filter="url(#ds)"><path d="m217 458 205-48 181 54-201 52Z" fill="#32815f" stroke="#235a47" stroke-width="3"/><path d="m235 458 70-16 43 12m77 33 78-19 38 10m-211-38 50-12 70 20" stroke="#e5bd6c" stroke-width="3" fill="none"/><path d="m346 455 59-15 59 18-59 16Z" fill="#263c32" stroke="#d5c38e" stroke-width="2"/><path d="m375 487 45-11 45 14-45 12Z" fill="#d5d4b8"/><g fill="#f4c77a"><ellipse cx="237" cy="457" rx="5" ry="3"/><ellipse cx="421" cy="420" rx="5" ry="3"/><ellipse cx="580" cy="464" rx="5" ry="3"/><ellipse cx="401" cy="507" rx="5" ry="3"/></g></g>
+<g id="heater" filter="url(#ds)"><path d="m266 409 154-39 156 40-157 44Z" fill="#bd7245" stroke="#965d3a" stroke-width="3"/><path d="m286 409 130-32 126 33-123 34Z" fill="#ebbb7a"/><path d="m320 411 95-24 99 24-96 26Z" stroke="#a95a3e" stroke-width="4" fill="none"/></g>
+<g id="chamber" filter="url(#ds)"><path d="M296 194q0-27 119-27t119 27v188q0 34-119 34t-119-34Z" fill="url(#jar)" stroke="#668e7d" stroke-width="3"/><ellipse cx="415" cy="193" rx="119" ry="30" fill="#cfdec9" stroke="#668e7d" stroke-width="3"/><ellipse cx="415" cy="382" rx="117" ry="31" fill="#8cb39b33" stroke="#668e7d" stroke-width="2"/><path d="M313 217V365M516 217v148" stroke="#fff9d9" opacity=".7" stroke-width="5" stroke-linecap="round"/><g id="samples"><path d="M355 270h36l-5 80q-13 17-26 0Z M434 270h36l-5 80q-13 17-26 0Z" fill="#edf1d7" fill-opacity=".85" stroke="#749584" stroke-width="2"/><path d="M359 326h28l-2 22q-13 14-24 0Z M438 326h28l-2 22q-13 14-24 0Z" fill="#e6b065" opacity=".8"/><path d="M352 267h42m37 0h42" stroke="#668c76" stroke-width="8"/></g></g>
+<g id="lid" filter="url(#ds)"><path d="M285 161v21q0 37 130 37t130-37v-21" fill="#84988a" stroke="#567461" stroke-width="3"/><ellipse cx="415" cy="161" rx="130" ry="36" fill="#c4cbb2" stroke="#567461" stroke-width="3"/><ellipse cx="415" cy="161" rx="105" ry="24" fill="#a8b49e"/><rect x="403" y="123" width="26" height="35" rx="4" fill="#9caa9b" stroke="#547565" stroke-width="2"/></g>
+<g id="pump" filter="url(#ds)"><rect x="610" y="270" width="86" height="100" rx="14" fill="#536a5d" stroke="#2d594a" stroke-width="3"/><circle cx="653" cy="307" r="24" fill="#d6d5b9" stroke="#34584b" stroke-width="3"/><circle cx="653" cy="307" r="9" fill="#638273"/><path d="M644 270v-35h-18" stroke="#708c7d" stroke-width="8" fill="none"/></g>
+<path id="tube" d="M416 124C418 26 683 68 644 237" stroke="#b0654f" fill="none" stroke-width="8" stroke-linecap="round" stroke-dasharray="390" stroke-dashoffset="390"/>
+<g id="labels" font-size="17" fill="#456253" font-family="Arial"><path d="M291 233h-63l-36-28H67M265 410h-80l-25 25H67M217 461h-69l-22 36H67" stroke="#809782" stroke-width="2" fill="none"/><text x="67" y="195">Vacuum chamber</text><text x="67" y="425">Heater</text><text x="67" y="487">Control PCB</text><text x="602" y="398">Pump</text></g>
+</svg><img id="vapor-render" src="vapor.webp" alt="Actual Vapor-X CAD rendering from the Lambert iGEM project wiki"><div id="vapor-credit" class="art-note">Concept illustration · not to scale</div></div><div class="scene-index"><span></span><span></span><span></span><span></span></div></div></section>
+<section class="build-gallery" aria-label="Vapor-X project photos"><div class="gallery-inner"><div class="gallery-heading"><p class="kicker">Vapor-X</p><h3>Vapor-X project gallery</h3><p>PCB design · CAD and 3D printing · embedded firmware · IoT · web app design · team-building</p></div><div class="gallery-strip"><figure><img loading="lazy" src="photos/p2-1.webp" alt="Vapor-X control circuit board"><figcaption>Custom circuit board</figcaption></figure><figure><img loading="lazy" src="photos/p2-2.webp" alt="Assembled Vapor-X dryer on a table"><figcaption>Assembled Vapor-X</figcaption></figure><figure><img loading="lazy" src="photos/p2-3.webp" alt="Vapor-X web app on a phone"><figcaption>Remote control interface</figcaption></figure><figure><img loading="lazy" src="photos/p2-4.webp" alt="CAD design of the Vapor-X enclosure"><figcaption>Enclosure CAD</figcaption></figure></div></div></section>
+<section id="swarm" class="story swarm"><div class="stage sticky"><div class="copy"><p class="kicker">Synthetic biology · Lambert iGEM</p><div class="panel" data-at="0"><h2>SWARM</h2><p>Our 2026 project, SWARM, focused on honeybees threatened by deformed wing virus and Varroa mites.</p></div><div class="panel" data-at=".34"><h2>Minibinders and RNAi</h2><p>We explored designed minibinders targeting the virus and RNA interference targeting the mites.</p></div><div class="panel" data-at=".69"><h2>PRINCE pipeline</h2><p>We developed PRINCE, a computational pipeline for prioritizing binding sites and guiding protein design.</p><a class="underlink" href="https://2026.igem.wiki/lambert-ga/" target="_blank" rel="noopener">Explore SWARM</a></div></div>
+<div class="art bioart"><svg viewBox="0 0 800 700" role="img" aria-label="Honeycomb transforming into a conceptual virus and designed protein"><g id="hexes"></g><g id="bee" transform="translate(400 330)"><g stroke="#576e4e" stroke-width="3" fill="#f2f6dc" fill-opacity=".8"><ellipse cx="-58" cy="-60" rx="78" ry="28" transform="rotate(32 -58 -60)"/><ellipse cx="58" cy="-60" rx="78" ry="28" transform="rotate(-32 58 -60)"/></g><ellipse cy="5" rx="62" ry="92" fill="#e6b452" stroke="#7a693c" stroke-width="3"/><path d="M-53-25Q0-8 53-25M-60 9Q0 29 60 9M-51 44Q0 59 51 44" fill="none" stroke="#554a38" stroke-width="17"/><circle cy="-68" r="33" fill="#665840"/><path d="M-14-93-35-125M14-93 35-125" stroke="#665840" stroke-width="5" stroke-linecap="round"/></g><g id="virus" transform="translate(400 330)"><g id="protein-particles"></g><circle r="126" fill="#ae7053" stroke="#804e3a" stroke-width="4"/><g id="capsid"></g><g id="binder"><path d="M95-77q60-30 95 0t-24 56q-41 15-71-7Z" fill="#68917a" stroke="#3f6f57" stroke-width="4"/><path d="M116-65q25 15 50 2m-37 22q18 7 37-1" fill="none" stroke="#d2d9a6" stroke-width="5" stroke-linecap="round"/></g></g></svg><div class="art-note">Illustrative biological models</div></div><div class="scene-index"><span></span><span></span><span></span></div></div></section>
+<section id="launcher" class="story photo-story warm" style="--steps:3"><div class="stage sticky"><div class="copy"><p class="kicker">Mechanical design · Pickleball Launcher</p><div class="panel" data-at="0"><h2>Pickleball Launcher</h2><p>The Pickleball Launcher used a motor driver and a 12 V power supply to simultaneously control two motors.</p></div><div class="panel" data-at="0.37"><h2>Mechanical design</h2><p>Attached to the two motors are RC car wheels used as flywheels to generate friction and launch the pickleball forward.</p></div><div class="panel" data-at="0.73"><h2>Motor control</h2><p>The machine could be controlled by a mobile Bluetooth app or a potentiometer.</p><div class="project-skills">Circuit design · CAD · mechanical design · embedded systems · IoT</div><div class="project-links"><a class="underlink" href="https://drive.google.com/drive/folders/1Ri-dHQVJBI-EpjswmZctmUWVzoFK3ToQ?usp=sharing" target="_blank" rel="noopener">Arduino source code</a></div></div></div><div class="art photo-art"><div class="photo-stage"><div class="photo-scene single" data-frame="0"><figure><img src="photos/p3-4.webp" loading="lazy" alt="Mechanical CAD model"><figcaption>Mechanical CAD model</figcaption></figure></div><div class="photo-scene paired" data-frame="1"><figure><img src="photos/p3-1.webp" loading="lazy" alt="Flywheel launcher prototype"><figcaption>Flywheel launcher prototype</figcaption></figure><figure><img src="photos/p3-2.webp" loading="lazy" alt="Motor control and wiring"><figcaption>Motor control and wiring</figcaption></figure></div><div class="photo-scene single" data-frame="2"><figure><img src="photos/p3-3.webp" loading="lazy" alt="Assembled launcher"><figcaption>Assembled launcher</figcaption></figure></div></div></div><div class="scene-index"><span></span><span></span><span></span></div></div></section><section id="reader" class="story photo-story cool" style="--steps:3"><div class="stage sticky"><div class="copy"><p class="kicker">UCLA Ozcan Lab · Raspberry Pi-based assay reader</p><div class="panel" data-at="0"><h2>Raspberry Pi Assay Reader</h2><p>This project is part of my remote internship at the Ozcan Lab at the UCLA Samueli School of Engineering. The project involves detecting biomarkers in a sample of blood serum that can indicate the presence of cancer. The assay uses a LAMP (loop-mediated isothermal amplification) reaction.</p></div><div class="panel" data-at="0.37"><h2>Temperature control</h2><p>My work in this project involves creating a Raspberry Pi-based system that carries out and reads the output of the reaction. It includes a three-zone heating module controlled by a Raspberry Pi 5. Each zone operates at varying temperatures to melt wax barriers with different melting points and release reagents at specific stages of the assay.</p></div><div class="panel" data-at="0.73"><h2>Camera-based readout</h2><p>Then, an overhead camera connected to the Raspberry Pi reads the output of the reaction to detect the presence of the cancer biomarker.</p><div class="project-skills">Circuit design · PCB design · microcontroller embedded systems</div></div></div><div class="art photo-art"><div class="photo-stage"><div class="photo-scene single" data-frame="0"><figure><img src="photos/p4-1.webp" loading="lazy" alt="Circuit architecture and temperature-control channels"><figcaption>Circuit architecture and temperature-control channels</figcaption></figure></div><div class="photo-scene single" data-frame="1"><figure><img src="photos/p4-2.webp" loading="lazy" alt="Breadboard prototype with heater connections"><figcaption>Breadboard prototype with heater connections</figcaption></figure></div><div class="photo-scene single" data-frame="2"><figure><img src="photos/p4-3.webp" loading="lazy" alt="Custom heater controller PCB"><figcaption>Custom heater controller PCB</figcaption></figure></div></div></div><div class="scene-index"><span></span><span></span><span></span></div></div></section><section id="vertical" class="story photo-story cool" style="--steps:2"><div class="stage sticky"><div class="copy"><p class="kicker">UCLA Ozcan Lab · Vertical flow assay automation</p><div class="panel" data-at="0"><h2>Vertical Flow Assay Automation</h2><p>This project is also part of my remote internship at the Ozcan Lab. It detects proteins in a sample of blood serum that can indicate risk of an acute myocardial infarction, or a heart attack. The blood serum enters a vertical flow assay. Detection of the biomarker causes gold nanoparticles to accumulate, producing a red optical signal.</p></div><div class="panel" data-at="0.52"><h2>Automated dispensing</h2><p>My contribution involves designing a Raspberry Pi-based system that automatically dispenses solutions required to go into the assay from pre-filled syringes. The system includes stepper motors that push the syringe plungers down at fixed time intervals. An overhead camera connected to the Raspberry Pi reads the vertical flow assay and uses an AI pipeline to determine the relationship between the intensity of the color change and the presence of the heart attack biomarker.</p><div class="project-skills">Circuit design · CAD · embedded systems · mechanical design</div></div></div><div class="art photo-art"><div class="photo-stage"><div class="photo-scene single" data-frame="0"><figure><img src="photos/p5-1.webp" loading="lazy" alt="Syringe automation mechanism CAD"><figcaption>Syringe automation mechanism CAD</figcaption></figure></div></div></div><div class="scene-index"><span></span><span></span></div></div></section><section id="attendance" class="story photo-story warm" style="--steps:2"><div class="stage sticky"><div class="copy"><p class="kicker">Computer vision · Attendance System</p><div class="panel" data-at="0"><h2>Machine Learning Attendance System</h2><p>This Python project is a facial recognition system designed to make taking attendance easier for teachers. It uses 5–10 images of each student’s face from different angles and encodes each face in a specific format.</p></div><div class="panel" data-at="0.52"><h2>Recognition and attendance logs</h2><p>Then, it uses a webcam to detect a face, encode it, and compare it to the pre-existing encodings of the students to match it to a specific student and mark them as present. This was a prototype; use in a classroom would require consent and privacy safeguards.</p><div class="project-skills">App design · computer vision · machine learning · Python</div><div class="project-links"><a class="underlink" href="https://youtu.be/0fj09tKC7rU" target="_blank" rel="noopener">Demo video</a><a class="underlink" href="https://drive.google.com/file/d/1M-tS9MiAjzPR30TP1ktwIJinQ5GXGCW9/view?usp=sharing" target="_blank" rel="noopener">Source code</a></div></div></div><div class="art photo-art"><div class="photo-stage"><div class="photo-scene single" data-frame="0"><figure><img src="photos/p6-2.webp" loading="lazy" alt="Facial recognition demonstration"><figcaption>Facial recognition demonstration</figcaption></figure></div><div class="photo-scene single" data-frame="1"><figure><img src="photos/p6-1.webp" loading="lazy" alt="Generated attendance log"><figcaption>Generated attendance log</figcaption></figure></div></div></div><div class="scene-index"><span></span><span></span></div></div></section><section id="lymeguard" class="story photo-story light" style="--steps:2"><div class="stage sticky"><div class="copy"><p class="kicker">Mobile development · LymeGuard</p><div class="panel" data-at="0"><h2>LymeGuard</h2><p>LymeGuard addresses the lack of awareness and early detection surrounding Lyme disease. CDC estimates that about 476,000 people may be diagnosed and treated for Lyme disease each year in the U.S. Lyme presents itself in different ways, so not all patients have the same symptoms. For example, the characteristic rash occurs in approximately 70–80% of infected people. LymeGuard educates users on tick bite prevention, proper tick removal, possible symptoms, and seeking medical care.</p></div><div class="panel" data-at="0.52"><h2>Symptom logging</h2><p>Users can log tick bites and symptoms with images, creating a detailed record they can easily share with healthcare providers to support diagnosis and timely treatment. The app is an educational tool, not a substitute for medical care.</p><p class="source-note"><a href="https://www.cdc.gov/lyme/data-research/facts-stats/" target="_blank" rel="noopener">CDC surveillance data</a> · <a href="https://www.cdc.gov/lyme/signs-symptoms/index.html" target="_blank" rel="noopener">CDC symptom guidance</a></p><div class="project-skills">SwiftUI programming · mobile app design · front-end development</div></div></div><div class="art photo-art"><div class="photo-stage"><div class="photo-scene single" data-frame="0"><figure><img src="photos/p7-1.webp" loading="lazy" alt="LymeGuard application home screen"><figcaption>LymeGuard application home screen</figcaption></figure></div></div></div><div class="scene-index"><span></span><span></span></div></div></section><section id="schoolcaddy" class="story photo-story warm" style="--steps:2"><div class="stage sticky"><div class="copy"><p class="kicker">Web development · SchoolCaddy</p><div class="panel" data-at="0"><h2>SchoolCaddy</h2><p>SchoolCaddy was a Chrome extension built for students during the COVID-19 pandemic. It allowed students to organize and store their most commonly visited pages and open them all with the click of a button.</p></div><div class="panel" data-at="0.52"><h2>Shared link collections</h2><p>For ease of use, teachers could add all of the school-related links that students commonly use to the extension, export a JSON file, and send it to students. Students could import the JSON file into their own SchoolCaddy extension and open their favorite websites. To try it, extract the extension ZIP, enable Developer mode at chrome://extensions, and select Load unpacked.</p><div class="project-skills">HTML · CSS · JavaScript · web design · front-end development</div><div class="project-links"><a class="underlink" href="https://youtu.be/hQ-2LPW1WT4" target="_blank" rel="noopener">Watch demonstration</a><a class="underlink" href="https://drive.google.com/file/d/1W1qp1cDZUTPfAXcHqOY_xyaB06KZqNiK/view?usp=sharing" target="_blank" rel="noopener">Extension ZIP</a></div></div></div><div class="art photo-art"><div class="photo-stage"><div class="photo-scene single" data-frame="0"><figure><img src="photos/p8-1.webp" loading="lazy" alt="SchoolCaddy extension in Chrome"><figcaption>SchoolCaddy extension in Chrome</figcaption></figure></div><div class="photo-scene single" data-frame="1"><figure><img src="photos/p8-2.webp" loading="lazy" alt="SchoolCaddy saved-link organizer"><figcaption>SchoolCaddy saved-link organizer</figcaption></figure></div></div></div><div class="scene-index"><span></span><span></span></div></div></section><section id="people" class="people"><div class="people-inner"><div><p class="kicker">Activities</p><h2>Leadership &amp; service</h2></div><div class="roles"><article><b>Lambert iGEM</b><h3>Captain &amp; Hardware Lead</h3><p>Coordinating technical development, daily Hive Huddles and collaboration across research committees.</p></article><article><b>Blessings in a Backpack</b><h3>Officer</h3><p>Organizing food-packing sessions and maintaining our website to help support children facing food insecurity.</p></article><article><b>National Honor Society</b><h3>Officer</h3><p>Supporting a community of scholarship, service, leadership and character.</p></article></div></div></section>
+<section id="experience" class="profile"><div class="profile-inner"><p class="kicker">Experience &amp; education</p><h2>Experience &amp; education</h2><div class="profile-grid"><div><h3>Experience</h3>
+<article><div class="date">Aug 2024 – May 2028 (expected)</div><h4>Lambert iGEM Competition Team · Captain</h4><p>Member of Lambert’s iGEM synthetic biology competition team; featured on CBS program <em>60 Minutes</em>.</p></article>
+<article><div class="date">Sep 2024 – Present</div><h4>Ozcan Lab, UCLA Samueli School of Engineering · Intern</h4><p>Developing a low-cost Raspberry Pi–based diagnostic reader with temperature-controlled assay hardware for biomedical testing.</p></article>
+<article><div class="date">Jan 2026 – May 2028 (expected)</div><h4>National Honor Society · Officer</h4><p>Hosted community service workshops and education initiatives regarding healthcare and synthetic biology.</p></article>
+<article><div class="date">Sep 2024 – Mar 2026</div><h4>Lambert Mock Trial · Varsity</h4><p>Selected as one of two freshmen on the club’s varsity competition team.</p></article>
+<h3>Education</h3><article><div class="date">Aug 2024 – May 2028 (expected)</div><h4>Lambert High School · Suwanee, GA</h4><p>11th grade · GPA: <strong>4.45</strong></p><p>Pathways: Computer Science, Healthcare Science, Food and Nutrition.</p><p><strong>Honors coursework:</strong> AP Human Geography, AP Computer Science Principles, AP Psychology, AP Precalculus, AP Biology, AP Statistics, AP World History, AP Computer Science Applications, Essentials of Biotechnology, AP Calculus AB/BC, Applications of Biotechnology, AP Chemistry, DE US History, DE English Language/Composition, and DE US Government.</p></article>
+</div><div><h3>Recognition</h3><div class="award-list">
+<article><div class="date">2026</div><h4>Georgia Intellectual Property Alliance</h4><p>Young Inventor’s Award Winner</p></article>
+<article><div class="date">2025</div><h4>39th Stanford University Invitational Debate Competition</h4><p>Quarterfinalist</p></article>
+<article><div class="date">2024</div><h4>National FBLA</h4><p>Top 10 · Exploring Computer Science</p></article>
+<article><div class="date">2023</div><h4>GMEA All-State Band</h4><p>Trumpet player · top 1% of middle school musicians in the state</p></article>
+<article><div class="date">2021</div><h4>Georgia State Technology Fair</h4><p>First place</p></article></div>
+<h3>Skills</h3><article><h4>Programming</h4><p>Python, JavaScript, HTML, CSS, Arduino IDE, Java, Astro, React, SwiftUI</p><h4>Hardware</h4><p>Arduino, Raspberry Pi, CAD, KiCad, PCB design, 3D printing</p><h4>Languages</h4><p>English — native proficiency<br>Hindi — professional working proficiency<br>Spanish — elementary proficiency</p></article></div></div></div></section>
+</main><footer><div class="footer-name"><strong>Arjun Gulati</strong><br>Lambert High School, Georgia</div><a href="#top" class="back-top">Back to top</a></footer><script src="script.js"></script></body></html>
